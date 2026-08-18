@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3DGS – 3-dimensional Growth Space</title>
+
+    <meta name="description" content="3DGS – modularer, reversibler Begrünungsraum für Gebäude und urbane Flächen.">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f1e8;
+            color: #1f2a20;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        .hero {
+            max-width: 900px;
+        }
+
+        h1 {
+            font-size: clamp(4rem, 12vw, 9rem);
+            margin: 0;
+            letter-spacing: -0.06em;
+        }
+
+        .subtitle {
+            font-size: clamp(1.3rem, 3vw, 2.2rem);
+            margin: 10px 0 30px;
+        }
+
+        .intro {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .principles {
+            padding: 80px 20px;
+            background: #ffffff;
+        }
+
+        .principles-inner {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 25px;
+            border: 1px solid #d8d5ca;
+            border-radius: 12px;
+            background: #fafafa;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+
+        <h1>3DGS</h1>
+
+        <div class="subtitle">
+            3-dimensional Growth Space
+        </div>
+
+        <p class="intro">
+            Ein modularer, reversibler Begrünungsraum
+            für Gebäude und urbane Flächen.
+        </p>
+
+    </div>
+</header>
+
+
+<section class="principles">
+
+    <div class="principles-inner">
+
+        <h2>Vom Gebäude zum Wachstumsraum</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Vertikal</h3>
+                <p>
+                    Pflanzen wachsen entlang von Fassaden
+                    und vertikalen Strukturen.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Dreidimensional</h3>
+                <p>
+                    Seile und Strukturen überspannen
+                    den vorhandenen Raum und schaffen
+                    neue Wachstumsebenen.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Modular</h3>
+                <p>
+                    Die Elemente können angepasst,
+                    erweitert oder verändert werden.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Reversibel</h3>
+                <p>
+                    3DGS soll in bestehende Strukturen
+                    integriert werden können, ohne sie
+                    dauerhaft zu verändern.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    3DGS – 3-dimensional Growth Space
+</footer>
+
+</body>
+</html>
